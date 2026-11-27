@@ -395,7 +395,7 @@ const DEV={
  binghatti:{name:'Binghatti',sub:'Architectural landmarks and branded towers',intro:'Binghatti Developers is known for its distinctive façades and branded residences, including Bugatti and Mercedes-Benz Places, alongside well-priced apartment launches across the city.',
   facts:[['AED 525K','Art District entry price'],['60/40','Art District payment plan'],['2028','Vision Iconic handover']],
   projects:[
-   {n:'The Art District',tag:'Pre-launch · EOI registration open',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 525,000 (cash AED 480,000)',plan:'60/40: 10% booking, 10% after 1 month, 40% construction, 40% completion',hand:'To be announced',note:'1 bed from AED 850,000, 2 bed from AED 1,300,000. EOI registration opened 27 November 2026.'},
+   {n:'The Art District',tag:'Pre-launch · EOI registration open',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 525,000',plan:'60/40: 10% booking, 10% after 1 month, 40% construction, 40% completion',hand:'To be announced',note:'1 bed from AED 850,000, 2 bed from AED 1,300,000. EOI registration opened 27 November 2026.'},
    {n:'Vision Iconic',tag:'Launched 2026',loc:'Mercedes-Benz Places | Binghatti City, Nad Al Sheba (Meydan)',type:'1–5 bedroom residences and Royal Suites in a ~78-storey landmark',from:'approx. AED 2,250,000',plan:'Contact us for the current payment plan',hand:'2028',note:'Around 7–10 minutes to Downtown Dubai, beside a 65,000 m² central park.'}
   ]},
  danube:{name:'Danube',sub:'Pioneer of the 1% monthly payment plan',intro:'Danube Properties, part of Danube Group, is best known for its 1% monthly payment plan and towers whose names end in “z”. It says the plan has helped deliver more than 15,000 apartments.',
@@ -413,9 +413,9 @@ const OFFER={dev:'binghatti',label:'Special pre-launch offer',project:'The Art D
  text:'Apartments beside Tilal Binghatti in Al Rowaiyah First, about 2 km from Dubai Academic City. Register your Expression of Interest (EOI) early to secure your preferred unit before launch prices change.',
  img:'art-district-flyer.jpg',imgAlt:'The Art District by Binghatti pre-launch flyer: studios from AED 525,000, 1 bedroom AED 850,000, 2 bedroom AED 1,300,000, 60/40 payment plan',
  countdown:'2026-11-27T00:00:00Z',countdownLabel:'EOI registration opens 27 November 2026',
- head:['Unit','With payment plan','Pay in full (cash)'],
- rows:[['Studio','AED 525,000','AED 480,000'],['1 bedroom','AED 850,000','AED 790,000'],['2 bedroom','AED 1,300,000','AED 1,250,000']],
- note:'Payment plan: 10% on booking, 10% one month later, 40% during construction and 40% on completion. The cash price is a lower price for paying the full amount upfront.',
+ head:['Unit','Price from'],
+ rows:[['Studio','AED 525,000'],['1 bedroom','AED 850,000'],['2 bedroom','AED 1,300,000']],
+ note:'Payment plan: 10% on booking, 10% one month later, 40% during construction and 40% on completion. <b>Paying in full?</b> A special rate may be available for cash buyers. <a href="#contact">Contact me for details</a>.',
  cta:'Register your EOI'};
 {const o=OFFER,d=DEV[o.dev];
  document.getElementById('featured').innerHTML=`<div class="${o.img?'feat':''}">${o.img?`<img class="flyer" src="${o.img}" alt="${o.imgAlt||''}">`:''}<div>
