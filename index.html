@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estate Capital Investments</title>
+<title>Estate Capital Investments Ltd.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -41,9 +41,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(6,18,43,.92);backdrop-fi
 .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
 /* hero */
 .hero{min-height:min(88vh,760px);display:grid;align-items:end;overflow:hidden;padding-bottom:0}
-.sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%}
+.sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
 .hero,.phero{background:linear-gradient(180deg,#06122b 0%,#10285a 60%,#173468 100%)}
-.hero .sky{height:62%}.phero .sky{height:85%}
+.hero .sky,.phero .sky{height:100%}
 .hero::before,.phero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,18,43,.92) 0%,rgba(6,18,43,.7) 45%,rgba(6,18,43,0) 75%)}
 @media(max-width:700px){.hero::before,.phero::before{background:linear-gradient(180deg,rgba(6,18,43,.9) 0%,rgba(6,18,43,.75) 60%,rgba(6,18,43,.2) 100%)}}
 .hero .wrap{width:100%;padding-bottom:clamp(120px,18vw,220px)}
@@ -63,6 +63,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left}
 th{color:var(--gold2);font-weight:600}td.n{text-align:right;white-space:nowrap}th.n{text-align:right}
 /* portals */
+.pimg{position:relative;height:150px;overflow:hidden;margin:0}.pimg img{width:100%;height:100%;object-fit:cover;object-position:center 70%;display:block}.pimg b{position:absolute;left:20px;bottom:14px;font:700 38px Cinzel,serif;color:#ffe39a;text-shadow:0 2px 12px rgba(0,0,0,.8)}.pimg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,18,43,.85),rgba(6,18,43,.1) 70%)}.pimg b{z-index:1}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:22px}
 .portal ul{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:6px}.portal li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.1);padding:6px 0;font-size:15px}.portal li b{white-space:nowrap;color:var(--gold2)}
 .offer-dev{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -174,7 +175,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 
 <header>
   <div class="nav">
-    <a class="brand" href="#home"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="8" fill="none" stroke="#e6b84a" stroke-width="2"/><path d="M12 30V12h14M12 21h11M12 30h14" stroke="#ffe39a" stroke-width="3" fill="none"/></svg><span><b>Estate Capital Investments</b><small>Dubai property, made clear</small></span></a>
+    <a class="brand" href="#home"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="8" fill="none" stroke="#e6b84a" stroke-width="2"/><path d="M12 30V12h14M12 21h11M12 30h14" stroke="#ffe39a" stroke-width="3" fill="none"/></svg><span><b>Estate Capital Investments Ltd.</b><small>Dubai property, made clear</small></span></a>
     <nav aria-label="Main">
       <a href="#home">Home</a><a href="#damac">DAMAC</a><a href="#binghatti">Binghatti</a><a href="#danube">Danube</a><a href="#golden-visa">Golden Visa</a><a href="#returns">Your returns</a><a href="#contact">Contact</a>
     </nav>
@@ -185,10 +186,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <!-- HOME -->
 <section class="view" id="v-home">
   <div class="band hero">
-    <svg class="sky" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#city"/></svg>
+    <img class="sky" src="dubai-skyline.jpg" alt="" aria-hidden="true">
     <div class="wrap">
       <h1>Invest in Dubai.<br><span class="gold">Grow your wealth.</span><br>Build your future.</h1>
-      <p class="lead">Estate Capital Investments Ltd connects UK and international investors with off-plan and pre-launch homes from Dubai's leading developers: DAMAC, Binghatti and Danube. Prices, payment plans and expected returns, explained clearly.</p>
+      <p class="lead">Estate Capital Investments Ltd. connects UK and international investors with off-plan and pre-launch homes from Dubai's leading developers: DAMAC, Binghatti and Danube. Prices, payment plans and expected returns, explained clearly.</p>
       <div class="cta"><a class="btn" href="#binghatti" id="heroOffer">See the latest offer</a><a class="btn ghost" href="#contact">Book a call</a></div>
       <ul class="ticks"><li>Transparency</li><li>Professional support</li><li>Expert guidance</li><li>Your trusted partner</li></ul>
     </div>
@@ -204,7 +205,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <span class="tag">UAE government incentive · any developer</span>
         <h2 style="margin-top:12px">Dubai <span class="gold">Golden Visa</span></h2>
         <p class="lead">Buy property worth AED 2 million or more (about <b class="gvGbp">GBP 416K</b>) and you may qualify for 10-year renewable UAE residency for you and your family. Off-plan homes from approved developers can count.</p>
-        <div class="cta"><a class="btn" href="#golden-visa">Find out if you qualify</a><a class="btn ghost" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20to%20know%20if%20I%20could%20qualify%20for%20the%20Dubai%20Golden%20Visa." target="_blank" rel="noopener">Ask Seeven</a></div>
+        <div class="cta"><a class="btn" href="#golden-visa">Find out if you qualify</a><a class="btn ghost" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20to%20know%20if%20I%20could%20qualify%20for%20the%20Dubai%20Golden%20Visa." target="_blank" rel="noopener">Ask me</a></div>
       </div>
       <ul class="gv-list">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span><b>10-year residency</b>, renewable</span></li>
@@ -235,7 +236,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     <div class="wrap tease">
       <div class="tease-head">
         <h2>What could your Dubai property <span class="gold">earn?</span></h2>
-        <p class="lead">Move the slider to see a rough rental range for your budget. Your full, personal projection comes from a quick call with Seeven.</p>
+        <p class="lead">Move the slider to see a rough rental range for your budget. Your full, personal projection comes from a quick call with me.</p>
       </div>
       <div class="hooks">
         <div><b class="gold">6.7%</b><span>average gross rental yield on Dubai apartments (Aug 2026)</span></div>
@@ -263,18 +264,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0110 0v3h1a1 1 0 011 1v10a1 1 0 01-1 1H6a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h6V7a3 3 0 00-6 0z"/></svg><span>Value after handover</span><i>••••••</i></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0110 0v3h1a1 1 0 011 1v10a1 1 0 01-1 1H6a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h6V7a3 3 0 00-6 0z"/></svg><span>Total return over 5 years</span><i>••••••</i></li>
           </ul>
-          <p>Every developer prices and structures its payments differently. Seeven will run the real numbers for your budget, free and with no obligation.</p>
-          <div class="cta"><a class="btn" id="tWa" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20my%20personal%20Dubai%20property%20projection." target="_blank" rel="noopener">WhatsApp Seeven</a><a class="btn ghost" href="#contact" id="tCall">Request a callback</a></div>
+          <p>Every developer prices and structures its payments differently. I'll run the real numbers for your budget, free and with no obligation.</p>
+          <div class="cta"><a class="btn" id="tWa" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20my%20personal%20Dubai%20property%20projection." target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" href="#contact" id="tCall">Request a callback</a></div>
           <p class="hint">Or call <span style="white-space:nowrap">+44 7894 459 152</span></p>
         </div>
       </div>
-      <p class="disc">For illustration only. These figures are not a quote, an offer or financial advice, and do not reflect the real price, rent or return of any property. Contact Seeven for real numbers. Exchange rates used: GBP 1 = AED 4.8126 and EUR 1 = AED 4.1040 (mid-market, 26 November 2026); USD 1 = AED 3.6725 (fixed peg).</p>
+      <p class="disc">For illustration only. These figures are not a quote, an offer or financial advice, and do not reflect the real price, rent or return of any property. Contact me for real numbers. Exchange rates used: GBP 1 = AED 4.8126 and EUR 1 = AED 4.1040 (mid-market, 26 November 2026); USD 1 = AED 3.6725 (fixed peg).</p>
     </div>
   </div>
 </section>
 
 <section class="view" id="v-golden-visa">
-  <div class="band phero"><svg class="sky" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#city"/></svg>
+  <div class="band phero"><img class="sky" src="dubai-skyline.jpg" alt="" aria-hidden="true">
     <div class="wrap"><span class="tag">UAE government incentive</span>
       <h1 style="margin-top:12px">Dubai <span class="gold">Golden Visa</span></h1>
       <p class="lead" style="color:#dfe5f2">Invest. Live. Thrive. The UAE offers long-term residency to property investors. It isn't tied to any developer, so the home you buy with us can be your route to it.</p>
@@ -295,11 +296,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg><span>A base in Dubai while your property earns rent.</span></li>
     </ul>
     <h3>How we help</h3>
-    <p>Tell Seeven your budget and plans. He'll show you which current DAMAC, Binghatti or Danube homes reach the AED 2 million mark, explain how the payment plan fits, and point you to the official application once your purchase is registered.</p>
-    <div class="cta"><a class="btn" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20to%20know%20if%20I%20could%20qualify%20for%20the%20Dubai%20Golden%20Visa." target="_blank" rel="noopener">WhatsApp Seeven</a><a class="btn ghost" href="#contact" data-dev="Golden Visa through property">Request a callback</a></div>
+    <p>Tell me your budget and plans. I'll show you which current DAMAC, Binghatti or Danube homes reach the AED 2 million mark, explain how the payment plan fits, and point you to the official application once your purchase is registered.</p>
+    <div class="cta"><a class="btn" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20to%20know%20if%20I%20could%20qualify%20for%20the%20Dubai%20Golden%20Visa." target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" href="#contact" data-dev="Golden Visa through property">Request a callback</a></div>
     <h3>Tax</h3>
     <p>The UAE does not charge personal income tax. If you live in the UK, though, you may still owe UK tax on rent or gains from overseas property. Please check with a tax adviser.</p>
-    <p class="disc">Golden Visa rules are set by the UAE authorities (ICP, GDRFA Dubai and the Dubai Land Department), who decide every application. Rules and fees can change. Estate Capital Investments Ltd is not an immigration or tax adviser, and nothing here guarantees a visa, returns or capital growth. Rules checked 26 November 2026.</p>
+    <p class="disc">Golden Visa rules are set by the UAE authorities (ICP, GDRFA Dubai and the Dubai Land Department), who decide every application. Rules and fees can change. Estate Capital Investments Ltd. is not an immigration or tax adviser, and nothing here guarantees a visa, returns or capital growth. Rules checked 26 November 2026.</p>
   </div></div></div>
 </section>
 
@@ -308,8 +309,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   <div class="band">
     <div class="wrap contact">
       <div>
-        <h2>Estate Capital <span class="gold">Investments Ltd</span></h2>
-        <p class="lead">Committed to your future investment. Speak to Seeven about any DAMAC, Binghatti or Danube project. Meetings are by appointment only.</p>
+        <h2>Estate Capital <span class="gold">Investments Ltd.</span></h2>
+        <p class="lead">Committed to your future investment. Reach out about any DAMAC, Binghatti or Danube project. Meetings are by appointment only.</p>
         <ul class="cl">
           <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>+44 7894 459 152</span></li>
           <li><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><a href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27m%20interested%20in%20a%20Dubai%20property%20investment." target="_blank" rel="noopener">WhatsApp +44 7894 459 152</a></li>
@@ -343,7 +344,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     <h2>Privacy &amp; <span class="gold">cookies</span></h2>
     <p>Last updated 26 November 2026.</p>
     <h3>Who we are</h3>
-    <p>Estate Capital Investments Ltd (registered in England and Wales, Company No. 17501705; based in Epping, Essex, UK) is responsible for the personal information you give us through this website. Contact: <a href="mailto:seeven@eciltd.org">seeven@eciltd.org</a> or +44 7894 459 152.</p>
+    <p>Estate Capital Investments Ltd. (registered in England and Wales, Company No. 17501705; based in Epping, Essex, UK) is responsible for the personal information you give us through this website. Contact: <a href="mailto:seeven@eciltd.org">seeven@eciltd.org</a> or +44 7894 459 152.</p>
     <h3>What we collect and why</h3>
     <p>When you send an enquiry by the form, email or WhatsApp, we receive the details you choose to give: your name, email address, phone number, the projects you are interested in, your budget and your message. We use them only to reply to you and help with your property enquiry, because you asked us to (and in our legitimate interest of running our business).</p>
     <h3>Who we share it with</h3>
@@ -360,10 +361,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <a id="wa" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27m%20interested%20in%20a%20Dubai%20property%20investment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp us</span></a>
 
 <footer>
-  <svg viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" style="display:block;width:100%;height:clamp(140px,22vw,300px)" aria-hidden="true"><use href="#city"/></svg>
+  <img src="dubai-skyline.jpg" alt="" aria-hidden="true" style="display:block;width:100%;height:clamp(140px,22vw,300px);object-fit:cover;object-position:center 88%">
   <div class="band" style="padding-top:20px">
     <div class="wrap">
-      <div><div class="tagline gold">Invest in Dubai. Grow your wealth. Build your future.</div>Estate Capital Investments Ltd · Epping, Essex, UK · By appointment only<br>© 2026 Estate Capital Investments Ltd · Registered in England and Wales, Company No. 17501705 · www.eciltd.org · <a href="#privacy">Privacy &amp; cookies</a></div>
+      <div><div class="tagline gold">Invest in Dubai. Grow your wealth. Build your future.</div>Estate Capital Investments Ltd. · Epping, Essex, UK · By appointment only<br>© 2026 Estate Capital Investments Ltd. · Registered in England and Wales, Company No. 17501705 · www.eciltd.org · <a href="#privacy">Privacy &amp; cookies</a></div>
       <p style="max-width:70ch;margin:0">Prices, payment plans and dates are as published by developers and agents in October–November 2026 and can change at any time. Return figures are illustrative, not guaranteed. This site is not financial advice. DAMAC, Binghatti and Danube are trademarks of their respective owners.</p>
     </div>
   </div>
@@ -394,7 +395,7 @@ const DEV={
  binghatti:{name:'Binghatti',sub:'Architectural landmarks and branded towers',intro:'Binghatti Developers is known for its distinctive façades and branded residences, including Bugatti and Mercedes-Benz Places, alongside well-priced apartment launches across the city.',
   facts:[['AED 525K','Art District entry price'],['60/40','Art District payment plan'],['2028','Vision Iconic handover']],
   projects:[
-   {n:'The Art District',tag:'Pre-launch · EOI 27 Nov 2026',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 525,000 (cash AED 480,000)',plan:'60/40: 10% booking, 10% after 1 month, 40% construction, 40% completion',hand:'To be announced',note:'1 bed from AED 850,000, 2 bed from AED 1,300,000. EOI opens 27 November 2026.'},
+   {n:'The Art District',tag:'Pre-launch · EOI registration open',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 525,000 (cash AED 480,000)',plan:'60/40: 10% booking, 10% after 1 month, 40% construction, 40% completion',hand:'To be announced',note:'1 bed from AED 850,000, 2 bed from AED 1,300,000. EOI registration opened 27 November 2026.'},
    {n:'Vision Iconic',tag:'Launched 2026',loc:'Mercedes-Benz Places | Binghatti City, Nad Al Sheba (Meydan)',type:'1–5 bedroom residences and Royal Suites in a ~78-storey landmark',from:'approx. AED 2,250,000',plan:'Contact us for the current payment plan',hand:'2028',note:'Around 7–10 minutes to Downtown Dubai, beside a 65,000 m² central park.'}
   ]},
  danube:{name:'Danube',sub:'Pioneer of the 1% monthly payment plan',intro:'Danube Properties, part of Danube Group, is best known for its 1% monthly payment plan and towers whose names end in “z”. It says the plan has helped deliver more than 15,000 apartments.',
@@ -404,31 +405,31 @@ const DEV={
    {n:'Greenz',tag:'Launched Apr 2026',loc:'Dubai Academic City',type:'Townhouses and villas – Danube’s first villa community',from:'approx. AED 3,700,000',plan:'30/60, or 20% + 1% a month for 40 months + 40%',hand:'Q4 2029',note:'Family homes with Danube’s flexible instalment structure.'}
   ]}
 };
-const art=(k)=>`<svg viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#city"/><text x="60" y="${k==='danube'?150:130}" font-family="Cinzel,serif" font-size="110" font-weight="700" fill="#ffe39a" opacity=".9">${DEV[k].name}</text></svg>`;
+const art=(k)=>`<figure class="pimg"><img src="dubai-skyline.jpg" alt="" aria-hidden="true"></figure>`;
 /* HOME FEATURE: the developer with a current special offer is heroed; set OFFER.dev to that developer.
    Fields: dev, label, project, text, img (optional, an existing file), countdown (ISO date or ''), countdownLabel,
    head (table headings), rows (table rows), note, cta. */
 const OFFER={dev:'binghatti',label:'Special pre-launch offer',project:'The Art District',
  text:'Apartments beside Tilal Binghatti in Al Rowaiyah First, about 2 km from Dubai Academic City. Register your Expression of Interest (EOI) early to secure your preferred unit before launch prices change.',
  img:'art-district-flyer.jpg',imgAlt:'The Art District by Binghatti pre-launch flyer: studios from AED 525,000, 1 bedroom AED 850,000, 2 bedroom AED 1,300,000, 60/40 payment plan',
- countdown:'2026-11-27T00:00:00Z',countdownLabel:'EOI opens 27 November 2026',
- head:['Unit','Payment plan','Cash price'],
+ countdown:'2026-11-27T00:00:00Z',countdownLabel:'EOI registration opens 27 November 2026',
+ head:['Unit','With payment plan','Pay in full (cash)'],
  rows:[['Studio','AED 525,000','AED 480,000'],['1 bedroom','AED 850,000','AED 790,000'],['2 bedroom','AED 1,300,000','AED 1,250,000']],
- note:'60/40 plan: 10% on booking, 10% one month later, 40% during construction, 40% on completion.',
- cta:'Book your EOI today'};
+ note:'Payment plan: 10% on booking, 10% one month later, 40% during construction and 40% on completion. The cash price is a lower price for paying the full amount upfront.',
+ cta:'Register your EOI'};
 {const o=OFFER,d=DEV[o.dev];
  document.getElementById('featured').innerHTML=`<div class="${o.img?'feat':''}">${o.img?`<img class="flyer" src="${o.img}" alt="${o.imgAlt||''}">`:''}<div>
   <div class="offer-dev"><span class="tag">${o.label}</span><span class="tag">${d.name}</span></div>
   <h2 style="margin-top:12px">${o.project}</h2><p class="lead">${o.text}</p>
-  ${o.countdown?`<p style="margin:0;font-weight:600">${o.countdownLabel}</p><div class="count" id="count"></div>`:''}
+  ${o.countdown?`<p style="margin:0;font-weight:600" id="countLbl">${o.countdownLabel}</p><div class="count" id="count"></div>`:''}
   ${o.rows&&o.rows.length?`<table class="stack"><thead><tr>${o.head.map((h,i)=>`<th${i?' class="n"':''}>${h}</th>`).join('')}</tr></thead><tbody>${o.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${o.head[i]||''}"${i?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
   ${o.note?`<p class="disc">${o.note}</p>`:''}
   <div class="cta"><a class="btn" href="#contact" data-dev="${d.name} – ${o.project}">${o.cta}</a><a class="btn ghost" href="#${o.dev}">Enter ${d.name} portal</a></div></div></div>`;
- const ho=document.getElementById('heroOffer');ho.href='#'+o.dev;ho.textContent='See the '+o.project+' offer';
+ const ho=document.getElementById('heroOffer');ho.href='#'+o.dev;ho.textContent=(/^the /i.test(o.project)?'See ':'See the ')+o.project+' offer';
  document.getElementById('others').innerHTML=Object.keys(DEV).filter(k=>k!==o.dev).map(k=>`<a class="portal" href="#${k}">${art(k)}<div><h3>${DEV[k].name}</h3><p>${DEV[k].sub}</p><ul>${DEV[k].projects.map(p=>`<li><span>${p.n}</span><b>${p.from.replace(/ \(.*\)/,'')}</b></li>`).join('')}</ul><span>Enter ${DEV[k].name} portal →</span></div></a>`).join('');}
 
 for(const k in DEV){const d=DEV[k];
- document.getElementById('v-'+k).innerHTML=`<div class="band phero"><svg class="sky" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#city"/></svg><div class="wrap"><span class="tag">Developer portal</span><h1 style="margin-top:12px">${d.name} <span class="gold">portal</span></h1><p class="lead" style="color:#dfe5f2">${d.intro}</p><div class="facts">${d.facts.map(f=>`<div><b>${f[0]}</b><small>${f[1]}</small></div>`).join('')}</div></div></div>
+ document.getElementById('v-'+k).innerHTML=`<div class="band phero"><img class="sky" src="dubai-skyline.jpg" alt="" aria-hidden="true"><div class="wrap"><span class="tag">Developer portal</span><h1 style="margin-top:12px">${d.name} <span class="gold">portal</span></h1><p class="lead" style="color:#dfe5f2">${d.intro}</p><div class="facts">${d.facts.map(f=>`<div><b>${f[0]}</b><small>${f[1]}</small></div>`).join('')}</div></div></div>
  <div class="band"><div class="wrap"><h2>Latest ${d.name} launches</h2><div class="proj">${d.projects.map(p=>`<article class="card"><span class="tag">${p.tag}</span><h3>${p.n}</h3><dl><dt>Location</dt><dd>${p.loc}</dd><dt>Homes</dt><dd>${p.type}</dd><dt>From</dt><dd>${p.from}</dd><dt>Payment plan</dt><dd>${p.plan}</dd><dt>Handover</dt><dd>${p.hand}</dd></dl><p class="note">${p.note}</p><a class="btn" href="#contact" data-dev="${d.name} – ${p.n}">Register interest</a></article>`).join('')}</div>
  <p class="disc" style="margin-top:20px">Expected returns depend on area and unit. Dubai apartments averaged a 6.7% gross yield in August 2026. Only launches confirmed by the developer are listed; projects last updated 26 November 2026. See <a href="#returns">what your property could earn</a>.</p></div></div>`;}
 
@@ -443,7 +444,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-dev]');if(
 
 /* countdown */
 const target=new Date(OFFER.countdown||0).getTime();const cEl=document.getElementById('count')||document.createElement('div');
-const tick=()=>{let ms=target-Date.now();if(ms<=0){cEl.innerHTML='<div style="min-width:auto"><b>EOI now open</b><small>Register your EOI today</small></div>';return}
+const tick=()=>{let ms=target-Date.now();if(ms<=0){cEl.innerHTML=`<div style="min-width:auto"><b>EOI registration now open</b><small>${OFFER.project} by ${DEV[OFFER.dev].name}</small></div>`;const l=document.getElementById('countLbl');if(l)l.remove();return}
  const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
  cEl.innerHTML=[[d,'days'],[h,'hours'],[m,'mins'],[s,'secs']].map(x=>`<div><b>${String(x[0]).padStart(2,'0')}</b><small>${x[1]}</small></div>`).join('');};
 tick();const timer=setInterval(tick,1000);
@@ -478,7 +479,7 @@ $('enq').addEventListener('submit',async e=>{e.preventDefault();
  if($('fHp').value)return;
  const btn=$('enq').querySelector('button[type=submit]');btn.disabled=true;$('status').textContent='Sending…';
  try{const r=await fetch(FORM,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({name:$('fName').value,email:$('fEmail').value,phone:$('fPhone').value,interest:$('fDev').value,budget:$('fBudget').value,message:$('fMsg').value,_subject:'Website enquiry: '+$('fDev').value})});
-  if(!r.ok)throw new Error(r.status);$('enq').reset();$('status').textContent='Thank you, your enquiry has been sent. Seeven will be in touch shortly.';}
+  if(!r.ok)throw new Error(r.status);$('enq').reset();$('status').textContent='Thank you, your enquiry has been sent. I\'ll be in touch shortly.';}
  catch(err){mailFallback();}
  finally{btn.disabled=false;}});
 $('copyEnq').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(body());$('status').textContent='Enquiry copied. Paste it into an email to '+EMAIL+'.'}catch(err){$('status').textContent='Copy was blocked here. Please email '+EMAIL+' directly.'}});
