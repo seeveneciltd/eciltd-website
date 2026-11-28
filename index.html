@@ -140,6 +140,7 @@ form .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 1
 #wa svg{width:26px;height:26px;fill:#fff}#wa:hover{background:#17914a}
 @media(max-width:600px){#wa span{display:none}#wa{padding:13px}}
 .legal{max-width:760px}.legal h3{margin-top:28px}.legal p,.legal li{color:#dfe5f2}
+.fband{position:relative;height:clamp(150px,18vw,260px);overflow:hidden;background:#06122b}.fband img{display:block;width:min(100%,1000px);height:100%;margin:0 auto;object-fit:cover;object-position:center 62%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)}.fband::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06122b 0%,rgba(6,18,43,0) 30%,rgba(4,12,30,0) 75%,#040c1e 100%)}@media(max-width:1000px){.fband img{-webkit-mask-image:none;mask-image:none}}
 footer{border-top:1px solid var(--line);background:#040c1e;position:relative;z-index:1}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:13px;color:var(--mute)}
 .tagline{font-family:Cinzel,serif;font-size:18px}
@@ -367,7 +368,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <a id="wa" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27m%20interested%20in%20a%20Dubai%20property%20investment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp us</span></a>
 
 <footer>
-  <img src="dubai-skyline.jpg" alt="" aria-hidden="true" style="display:block;width:100%;height:clamp(140px,22vw,300px);object-fit:cover;object-position:center 88%">
+  <div class="fband"><img src="dubai-skyline.jpg" alt="" aria-hidden="true"></div>
   <div class="band" style="padding-top:20px">
     <div class="wrap">
       <div><div class="tagline gold">Invest in Dubai. Grow your wealth. Build your future.</div>Estate Capital Investments Ltd. · Essex, UK · By appointment only<br>© 2026 Estate Capital Investments Ltd. · Registered in England and Wales, Company No. 17501705 · www.eciltd.org · <a href="#privacy">Privacy &amp; cookies</a></div>
