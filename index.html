@@ -41,9 +41,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(6,18,43,.92);backdrop-fi
 .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
 /* hero */
 .hero{min-height:min(88vh,760px);display:grid;align-items:end;overflow:hidden;padding-bottom:0}
-.sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .hero,.phero{background:linear-gradient(180deg,#06122b 0%,#10285a 60%,#173468 100%)}
-.hero .sky,.phero .sky{height:100%}
+.hero .sky,.phero .sky{height:100%}.hero .sky{object-position:15% 30%}
 .hero::before,.phero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,18,43,.92) 0%,rgba(6,18,43,.7) 45%,rgba(6,18,43,0) 75%)}
 @media(max-width:700px){.hero::before,.phero::before{background:linear-gradient(180deg,rgba(6,18,43,.9) 0%,rgba(6,18,43,.75) 60%,rgba(6,18,43,.2) 100%)}}
 .hero .wrap{width:100%;padding-bottom:clamp(120px,18vw,220px)}
@@ -63,7 +63,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left}
 th{color:var(--gold2);font-weight:600}td.n{text-align:right;white-space:nowrap}th.n{text-align:right}
 /* portals */
-.pimg{position:relative;height:150px;overflow:hidden;margin:0}.pimg img{width:100%;height:100%;object-fit:cover;object-position:center 70%;display:block}.pimg b{position:absolute;left:20px;bottom:14px;font:700 38px Cinzel,serif;color:#ffe39a;text-shadow:0 2px 12px rgba(0,0,0,.8)}.pimg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,18,43,.85),rgba(6,18,43,.1) 70%)}.pimg b{z-index:1}
+.pimg{position:relative;height:150px;overflow:hidden;margin:0}.pimg img{width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block}.pimg b{position:absolute;left:20px;bottom:14px;font:700 38px Cinzel,serif;color:#ffe39a;text-shadow:0 2px 12px rgba(0,0,0,.8)}.pimg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,18,43,.85),rgba(6,18,43,.1) 70%)}.pimg b{z-index:1}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:22px}
 .portal ul{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:6px}.portal li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.1);padding:6px 0;font-size:15px}.portal li b{white-space:nowrap;color:var(--gold2)}
 .offer-dev{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -135,12 +135,12 @@ form .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 1
 .chk{display:flex;align-items:center;gap:10px;margin:0;min-height:44px;padding:8px 12px;border:1px solid rgba(255,255,255,.2);border-radius:10px;background:#081633;cursor:pointer;font-weight:500;font-size:14px}
 .chk input{width:20px;height:20px;min-height:0;flex:none;accent-color:#e6b84a;margin:0}
 .chk:has(input:checked){border-color:var(--gold);background:rgba(230,184,74,.12)}
+.book{display:flex;flex-wrap:wrap;align-items:center;gap:14px 16px;margin:20px 0 6px;padding:18px 20px;border:1.5px solid var(--gold);border-radius:14px;background:rgba(230,184,74,.08)}.book>svg{width:34px;height:34px;fill:var(--gold);flex:none}.book>div{flex:1 1 220px}.book b{display:block;font:700 20px Cinzel,serif;color:var(--gold2)}.book span{color:#dfe5f2;font-size:15px}
 #status{font-size:14px;color:var(--gold2);min-height:1.4em}
 #wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:10px 18px 10px 14px;border-radius:999px;background:#1fa855;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 #wa svg{width:26px;height:26px;fill:#fff}#wa:hover{background:#17914a}
 @media(max-width:600px){#wa span{display:none}#wa{padding:13px}}
 .legal{max-width:760px}.legal h3{margin-top:28px}.legal p,.legal li{color:#dfe5f2}
-.fband{position:relative;height:clamp(150px,18vw,260px);overflow:hidden;background:#06122b}.fband img{display:block;width:min(100%,1000px);height:100%;margin:0 auto;object-fit:cover;object-position:center 62%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)}.fband::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06122b 0%,rgba(6,18,43,0) 30%,rgba(4,12,30,0) 75%,#040c1e 100%)}@media(max-width:1000px){.fband img{-webkit-mask-image:none;mask-image:none}}
 footer{border-top:1px solid var(--line);background:#040c1e;position:relative;z-index:1}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:13px;color:var(--mute)}
 .tagline{font-family:Cinzel,serif;font-size:18px}
@@ -196,7 +196,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     <div class="wrap">
       <h1>Invest in Dubai.<br><span class="gold">Grow your wealth.</span><br>Build your future.</h1>
       <p class="lead">Estate Capital Investments Ltd. connects UK and international investors with off-plan and pre-launch homes from Dubai's leading developers: DAMAC, Binghatti and Danube. Prices, payment plans and expected returns, explained clearly.</p>
-      <div class="cta"><a class="btn" href="#binghatti" id="heroOffer">See the latest offer</a><a class="btn ghost" href="#contact">Book a call</a></div>
+      <div class="cta"><a class="btn" href="#binghatti" id="heroOffer">See the latest offer</a><a class="btn ghost" href="https://calendar.app.google/NRAHKuW8tyYccabX9" target="_blank" rel="noopener">Book a call</a></div>
       <ul class="ticks"><li>Transparency</li><li>Professional support</li><li>Expert guidance</li><li>Your trusted partner</li></ul>
     </div>
   </div>
@@ -271,7 +271,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0110 0v3h1a1 1 0 011 1v10a1 1 0 01-1 1H6a1 1 0 01-1-1V11a1 1 0 011-1zm2 0h6V7a3 3 0 00-6 0z"/></svg><span>Total return over 5 years</span><i>••••••</i></li>
           </ul>
           <p>Every developer prices and structures its payments differently. I'll run the real numbers for your budget, free and with no obligation.</p>
-          <div class="cta"><a class="btn" id="tWa" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20my%20personal%20Dubai%20property%20projection." target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" href="#contact" id="tCall">Request a callback</a></div>
+          <div class="cta"><a class="btn" id="tWa" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20my%20personal%20Dubai%20property%20projection." target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" href="https://calendar.app.google/NRAHKuW8tyYccabX9" target="_blank" rel="noopener">Book a free call</a><a class="btn ghost" href="#contact" id="tCall">Request a callback</a></div>
           <p class="hint">Or call <span style="white-space:nowrap">+44 7894 459 152</span></p>
         </div>
       </div>
@@ -303,7 +303,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     </ul>
     <h3>How we help</h3>
     <p>Tell me your budget and plans. I'll show you which current DAMAC, Binghatti or Danube homes reach the AED 2 million mark, explain how the payment plan fits, and point you to the official application once your purchase is registered.</p>
-    <div class="cta"><a class="btn" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20to%20know%20if%20I%20could%20qualify%20for%20the%20Dubai%20Golden%20Visa." target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" href="#contact" data-dev="Golden Visa through property">Request a callback</a></div>
+    <div class="cta"><a class="btn" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27d%20like%20to%20know%20if%20I%20could%20qualify%20for%20the%20Dubai%20Golden%20Visa." target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" href="#contact" data-dev="Golden Visa through property">Request a callback</a><a class="btn ghost" href="https://calendar.app.google/NRAHKuW8tyYccabX9" target="_blank" rel="noopener">Book a call</a></div>
     <h3>Tax</h3>
     <p>The UAE does not charge personal income tax. If you live in the UK, though, you may still owe UK tax on rent or gains from overseas property. Please check with a tax adviser.</p>
     <p class="disc">Golden Visa rules are set by the UAE authorities (ICP, GDRFA Dubai and the Dubai Land Department), who decide every application. Rules and fees can change. Estate Capital Investments Ltd. is not an immigration or tax adviser, and nothing here guarantees a visa, returns or capital growth. Rules checked 26 November 2026.</p>
@@ -317,6 +317,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <div>
         <h2>Estate Capital <span class="gold">Investments Ltd.</span></h2>
         <p class="lead">Committed to your future investment. Reach out about any DAMAC, Binghatti or Danube project. Meetings are by appointment only.</p>
+        <div class="book"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 011 1v15a1 1 0 01-1 1H4a1 1 0 01-1-1V5a1 1 0 011-1h3zm-2 8v9h14v-9zm2 2h4v4H7z"/></svg><div><b>Book a time with me</b><span>Pick a slot that suits you for a free, no-obligation call.</span></div><a class="btn" href="https://calendar.app.google/NRAHKuW8tyYccabX9" target="_blank" rel="noopener">See available times</a></div>
         <ul class="cl">
           <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>+44 7894 459 152</span></li>
           <li><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><a href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27m%20interested%20in%20a%20Dubai%20property%20investment." target="_blank" rel="noopener">WhatsApp +44 7894 459 152</a></li>
@@ -368,7 +369,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <a id="wa" href="https://wa.me/447894459152?text=Hello%20Seeven%2C%20I%27m%20interested%20in%20a%20Dubai%20property%20investment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp us</span></a>
 
 <footer>
-  <div class="fband"><img src="dubai-skyline.jpg" alt="" aria-hidden="true"></div>
+  <img src="dubai-skyline.jpg" alt="" aria-hidden="true" style="display:block;width:100%;height:clamp(140px,22vw,300px);object-fit:cover;object-position:center 62%">
   <div class="band" style="padding-top:20px">
     <div class="wrap">
       <div><div class="tagline gold">Invest in Dubai. Grow your wealth. Build your future.</div>Estate Capital Investments Ltd. · Essex, UK · By appointment only<br>© 2026 Estate Capital Investments Ltd. · Registered in England and Wales, Company No. 17501705 · www.eciltd.org · <a href="#privacy">Privacy &amp; cookies</a></div>
