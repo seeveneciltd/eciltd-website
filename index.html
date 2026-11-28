@@ -130,6 +130,11 @@ input[type=range]{padding:0;min-height:44px;border:0;background:transparent;acce
 .social svg{width:20px;height:20px;fill:var(--gold)}
 .social a:hover{background:rgba(230,184,74,.14)}
 form .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.chks{border:0;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}
+.chks legend{font-weight:600;font-size:14px;margin-bottom:8px;padding:0}.chks legend small{color:var(--mute);font-weight:500}
+.chk{display:flex;align-items:center;gap:10px;margin:0;min-height:44px;padding:8px 12px;border:1px solid rgba(255,255,255,.2);border-radius:10px;background:#081633;cursor:pointer;font-weight:500;font-size:14px}
+.chk input{width:20px;height:20px;min-height:0;flex:none;accent-color:#e6b84a;margin:0}
+.chk:has(input:checked){border-color:var(--gold);background:rgba(230,184,74,.12)}
 #status{font-size:14px;color:var(--gold2);min-height:1.4em}
 #wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:10px 18px 10px 14px;border-radius:999px;background:#1fa855;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 #wa svg{width:26px;height:26px;fill:#fff}#wa:hover{background:#17914a}
@@ -328,8 +333,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
           <div><label for="fPhone">Phone</label><input id="fPhone" type="tel" autocomplete="tel"></div>
         </div>
         <label for="fEmail">Email</label><input id="fEmail" type="email" required autocomplete="email">
+        <fieldset id="fDev" class="chks"><legend>Interested in <small>(choose any)</small></legend><label class="chk"><input type="checkbox" name="interest" value="Binghatti – The Art District"><span>Binghatti – The Art District</span></label><label class="chk"><input type="checkbox" name="interest" value="Binghatti – Vision Iconic"><span>Binghatti – Vision Iconic</span></label><label class="chk"><input type="checkbox" name="interest" value="DAMAC – Safa Gate"><span>DAMAC – Safa Gate</span></label><label class="chk"><input type="checkbox" name="interest" value="DAMAC – DAMAC Islands 2"><span>DAMAC – DAMAC Islands 2</span></label><label class="chk"><input type="checkbox" name="interest" value="Danube – Shahrukhz Residences"><span>Danube – Shahrukhz Residences</span></label><label class="chk"><input type="checkbox" name="interest" value="Danube – Greenz"><span>Danube – Greenz</span></label><label class="chk"><input type="checkbox" name="interest" value="Golden Visa through property"><span>Golden Visa through property</span></label><label class="chk"><input type="checkbox" name="interest" value="General advice"><span>General advice</span></label></fieldset>
         <div class="two">
-          <div><label for="fDev">Interested in</label><select id="fDev"><option>Binghatti – The Art District</option><option>Binghatti – Vision Iconic</option><option>DAMAC – Safa Gate</option><option>DAMAC – DAMAC Islands 2</option><option>Danube – Shahrukhz Residences</option><option>Danube – Greenz</option><option>Golden Visa through property</option><option>General advice</option></select></div>
+          
           <div><label for="fBudget">Budget</label><select id="fBudget"><option>Under AED 750K</option><option>AED 750K – 1.5M</option><option>AED 1.5M – 3M</option><option>Over AED 3M</option></select></div>
         </div>
         <input id="fHp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px"><label for="fMsg">Message</label><textarea id="fMsg" rows="4" placeholder="Unit type, timeline, cash or payment plan…"></textarea>
@@ -441,7 +447,7 @@ const show=()=>{const h=location.hash.slice(1);const v=views.includes(h)?h:'home
  document.querySelectorAll('.nav nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v)&&a.setAttribute('aria-current','page'));
  window.scrollTo(0,0);};
 window.addEventListener('hashchange',show);show();
-document.addEventListener('click',e=>{const a=e.target.closest('[data-dev]');if(!a)return;const s=document.getElementById('fDev');[...s.options].forEach(o=>{if(o.text===a.dataset.dev)s.value=o.text});if(a.dataset.brochure){const m=document.getElementById('fMsg');m.value='Please send me the brochure for '+a.dataset.brochure+'.';}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-dev]');if(!a)return;document.querySelectorAll('#fDev input').forEach(c=>{if(c.value===a.dataset.dev||a.dataset.dev.startsWith(c.value))c.checked=true});if(a.dataset.brochure){const m=document.getElementById('fMsg');m.value='Please send me the brochure for '+a.dataset.brochure+'.';}});
 
 /* countdown */
 const target=new Date(OFFER.countdown||0).getTime();const cEl=document.getElementById('count')||document.createElement('div');
@@ -470,16 +476,18 @@ $('tCall').addEventListener('click',()=>{const b=+$('tBudget').value;const sel=$
 $('tWa').addEventListener('click',()=>{$('tWa').href='https://wa.me/447894459152?text='+encodeURIComponent(`Hello Seeven, I'd like my personal Dubai property projection for a budget of about ${fmt(+$('tBudget').value,1000)}.`);});
 
 /* enquiry */
-const body=()=>`Name: ${$('fName').value}\nEmail: ${$('fEmail').value}\nPhone: ${$('fPhone').value}\nInterested in: ${$('fDev').value}\nBudget: ${$('fBudget').value}\n\n${$('fMsg').value}`;
+const picked=()=>[...document.querySelectorAll('#fDev input:checked')].map(c=>c.value);
+const interest=()=>picked().join(', ')||'Not specified';
+const body=()=>`Name: ${$('fName').value}\nEmail: ${$('fEmail').value}\nPhone: ${$('fPhone').value}\nInterested in: ${interest()}\nBudget: ${$('fBudget').value}\n\n${$('fMsg').value}`;
 const FORM='https://formspree.io/f/meagdlnv';
-const mailFallback=()=>{const href=`mailto:${EMAIL}?subject=${encodeURIComponent('Enquiry: '+$('fDev').value)}&body=${encodeURIComponent(body())}`;
+const mailFallback=()=>{const href=`mailto:${EMAIL}?subject=${encodeURIComponent('Enquiry: '+interest())}&body=${encodeURIComponent(body())}`;
  const a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
  $('status').textContent=`Your email app should open with the enquiry ready to send. If it doesn't, use “Copy enquiry” and email ${EMAIL}.`;};
 $('enq').addEventListener('submit',async e=>{e.preventDefault();
  if(!$('fName').value.trim()||!/\S+@\S+\.\S+/.test($('fEmail').value)){$('status').textContent='Please add your name and a valid email address.';return}
  if($('fHp').value)return;
  const btn=$('enq').querySelector('button[type=submit]');btn.disabled=true;$('status').textContent='Sending…';
- try{const r=await fetch(FORM,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({name:$('fName').value,email:$('fEmail').value,phone:$('fPhone').value,interest:$('fDev').value,budget:$('fBudget').value,message:$('fMsg').value,_subject:'Website enquiry: '+$('fDev').value})});
+ try{const r=await fetch(FORM,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({name:$('fName').value,email:$('fEmail').value,phone:$('fPhone').value,interest:interest(),budget:$('fBudget').value,message:$('fMsg').value,_subject:'Website enquiry: '+interest()})});
   if(!r.ok)throw new Error(r.status);$('enq').reset();$('status').textContent='Thank you, your enquiry has been sent. I\'ll be in touch shortly.';}
  catch(err){mailFallback();}
  finally{btn.disabled=false;}});
