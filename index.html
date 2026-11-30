@@ -246,7 +246,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       </div>
       <div class="hooks">
         <div><b class="gold">6.7%</b><span>average gross rental yield on Dubai apartments (Aug 2026)</span></div>
-        <div><b class="gold">10%</b><span>to reserve a home at The Art District launch</span></div>
+        <div><b class="gold">10%</b><span>to reserve a home at The Arts District launch</span></div>
         <div><b class="gold" id="hookFrom">GBP 107K</b><span>studios from, on the payment plan</span></div>
       </div>
 
@@ -335,7 +335,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
           <div><label for="fPhone">Phone</label><input id="fPhone" type="tel" autocomplete="tel"></div>
         </div>
         <label for="fEmail">Email</label><input id="fEmail" type="email" required autocomplete="email">
-        <fieldset id="fDev" class="chks"><legend>Interested in <small>(choose any)</small></legend><label class="chk"><input type="checkbox" name="interest" value="Binghatti – The Art District"><span>Binghatti – The Art District</span></label><label class="chk"><input type="checkbox" name="interest" value="Binghatti – Vision Iconic"><span>Binghatti – Vision Iconic</span></label><label class="chk"><input type="checkbox" name="interest" value="DAMAC – Safa Gate"><span>DAMAC – Safa Gate</span></label><label class="chk"><input type="checkbox" name="interest" value="DAMAC – DAMAC Islands 2"><span>DAMAC – DAMAC Islands 2</span></label><label class="chk"><input type="checkbox" name="interest" value="Danube – Shahrukhz Residences"><span>Danube – Shahrukhz Residences</span></label><label class="chk"><input type="checkbox" name="interest" value="Danube – Greenz"><span>Danube – Greenz</span></label><label class="chk"><input type="checkbox" name="interest" value="Golden Visa through property"><span>Golden Visa through property</span></label><label class="chk"><input type="checkbox" name="interest" value="General advice"><span>General advice</span></label></fieldset>
+        <fieldset id="fDev" class="chks"><legend>Interested in <small>(choose any)</small></legend><label class="chk"><input type="checkbox" name="interest" value="Binghatti – The Arts District"><span>Binghatti – The Arts District</span></label><label class="chk"><input type="checkbox" name="interest" value="Binghatti – Vision Iconic"><span>Binghatti – Vision Iconic</span></label><label class="chk"><input type="checkbox" name="interest" value="DAMAC – Safa Gate"><span>DAMAC – Safa Gate</span></label><label class="chk"><input type="checkbox" name="interest" value="DAMAC – DAMAC Islands 2"><span>DAMAC – DAMAC Islands 2</span></label><label class="chk"><input type="checkbox" name="interest" value="Danube – Shahrukhz Residences"><span>Danube – Shahrukhz Residences</span></label><label class="chk"><input type="checkbox" name="interest" value="Danube – Greenz"><span>Danube – Greenz</span></label><label class="chk"><input type="checkbox" name="interest" value="Golden Visa through property"><span>Golden Visa through property</span></label><label class="chk"><input type="checkbox" name="interest" value="General advice"><span>General advice</span></label></fieldset>
         <div class="two">
           
           <div><label for="fBudget">Budget</label><select id="fBudget"><option>Under AED 750K</option><option>AED 750K – 1.5M</option><option>AED 1.5M – 3M</option><option>Over AED 3M</option></select></div>
@@ -404,7 +404,7 @@ const DEV={
  binghatti:{name:'Binghatti',sub:'Architectural landmarks and branded towers',intro:'Binghatti Developers is known for its distinctive façades and branded residences, including Bugatti and Mercedes-Benz Places, alongside well-priced apartment launches across the city.',
   facts:[['AED 525K','Art District entry price'],['60/40','Art District payment plan'],['2028','Vision Iconic handover']],
   projects:[
-   {n:'The Art District',tag:'Pre-launch · EOI registration open',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 525,000',plan:'60/40: 10% booking, 10% after 1 month, 40% construction, 40% completion',hand:'To be announced',note:'1 bed from AED 850,000, 2 bed from AED 1,300,000. EOI registration opened 27 November 2026.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
+   {n:'The Arts District',tag:'Pre-launch · EOI registration open',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 525,000',plan:'60/40: 10% booking, 10% after 1 month, 40% construction, 40% completion',hand:'To be announced',note:'1 bed from AED 850,000, 2 bed from AED 1,300,000. EOI registration opened 27 November 2026.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
    {n:'Vision Iconic',tag:'Launched 2026',loc:'Mercedes-Benz Places | Binghatti City, Nad Al Sheba (Meydan)',type:'1–5 bedroom residences and Royal Suites in a ~78-storey landmark',from:'approx. AED 2,250,000',plan:'Contact me for the current payment plan',hand:'2028',note:'Around 7–10 minutes to Downtown Dubai, beside a 65,000 m² central park.',brochure:''}
   ]},
  danube:{name:'Danube',sub:'Pioneer of the 1% monthly payment plan',intro:'Danube Properties, part of Danube Group, is best known for its 1% monthly payment plan and towers whose names end in “z”. It says the plan has helped deliver more than 15,000 apartments.',
@@ -418,9 +418,9 @@ const art=(k)=>`<figure class="pimg"><img src="dubai-skyline.jpg" alt="" aria-hi
 /* HOME FEATURE: the developer with a current special offer is heroed; set OFFER.dev to that developer.
    Fields: dev, label, project, text, img (optional, an existing file), countdown (ISO date or ''), countdownLabel,
    head (table headings), rows (table rows), note, cta. */
-const OFFER={dev:'binghatti',label:'Special pre-launch offer',project:'The Art District',
+const OFFER={dev:'binghatti',label:'Special pre-launch offer',project:'The Arts District',
  text:'Apartments beside Tilal Binghatti in Al Rowaiyah First, about 2 km from Dubai Academic City. Register your Expression of Interest (EOI) early to secure your preferred unit before launch prices change.',
- img:'art-district-flyer.jpg',imgAlt:'The Art District by Binghatti pre-launch flyer: studios from AED 525,000, 1 bedroom AED 850,000, 2 bedroom AED 1,300,000, 60/40 payment plan',
+ img:'art-district-flyer.jpg',imgAlt:'The Arts District by Binghatti pre-launch flyer: studios from AED 525,000, 1 bedroom AED 850,000, 2 bedroom AED 1,300,000, 60/40 payment plan',
  countdown:'2026-11-27T00:00:00Z',countdownLabel:'EOI registration opens 27 November 2026',
  head:['Unit','Price from'],
  rows:[['Studio','AED 525,000'],['1 bedroom','AED 850,000'],['2 bedroom','AED 1,300,000']],
