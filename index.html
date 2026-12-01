@@ -260,8 +260,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       </div>
       <div class="hooks">
         <div><b class="gold">6.7%</b><span>average gross rental yield on Dubai apartments (Aug 2026)</span></div>
-        <div><b class="gold">10%</b><span>to reserve a home at The Arts District launch</span></div>
-        <div><b class="gold" id="hookFrom">GBP 107K</b><span>studios from, on the payment plan</span></div>
+        <div><b class="gold">2 Dec</b><span>The Arts District Phase 2 launch</span></div>
+        <div><b class="gold" id="hookFrom">GBP 110K</b><span>studios from, on the payment plan</span></div>
       </div>
 
       <div class="teaser">
@@ -413,9 +413,9 @@ const DEV={
    {n:'DAMAC Islands 2 – Phase 2',tag:'Launched Aug 2026',loc:'Dubailand',type:'Townhouses and villas, island-themed resort community',from:'approx. AED 2,750,000',plan:'75/25',hand:'Q2 2030',note:'Family townhouses with water parks, lagoons and resort amenities. Townhouse yields in Dubai average about 5.1% gross. <b>Limited-time offer:</b> DAMAC is waiving the Dubai Land Department registration fee on qualifying off-plan bookings made by 31 December 2026 (terms apply).',brochure:'https://www.eciltd.org/brochures/damac-islands-2.pdf'}
   ]},
  binghatti:{name:'Binghatti',sub:'Architectural landmarks and branded towers',intro:'Binghatti Developers is known for its distinctive façades and branded residences, including Bugatti and Mercedes-Benz Places, alongside well-priced apartment launches across the city.',
-  facts:[['AED 525K','Arts District entry price'],['60/40','Arts District payment plan'],['2028','Vision Iconic handover']],
+  facts:[['AED 540K','Arts District Phase 2 entry price'],['2 Dec','Arts District Phase 2 launch'],['2028','Vision Iconic handover']],
   projects:[
-   {n:'The Arts District',tag:'Pre-launch · EOI registration open',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 525,000',plan:'60/40: 10% booking, 10% after 1 month, 40% construction, 40% completion',hand:'To be announced',note:'1 bed from AED 850,000, 2 bed from AED 1,300,000. EOI registration opened 27 November 2026.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
+   {n:'The Arts District',tag:'Phase 2 launch · 2 December 2026',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 539,999',plan:'Contact me for the Phase 2 payment plan',hand:'To be announced',note:'Following the successful launch of Phase 1, Binghatti launches Phase 2 on 2 December 2026. 1 bedroom from AED 874,999, 2 bedroom from AED 1,424,999.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
    {n:'Vision Iconic',tag:'Launched 2026',loc:'Mercedes-Benz Places | Binghatti City, Nad Al Sheba (Meydan)',type:'1–5 bedroom residences and Royal Suites in a ~78-storey landmark',from:'approx. AED 2,250,000',plan:'Contact me for the current payment plan',hand:'2028',note:'Around 7–10 minutes to Downtown Dubai, beside a 65,000 m² central park.',brochure:''}
   ]},
  danube:{name:'Danube',sub:'Pioneer of the 1% monthly payment plan',intro:'Danube Properties, part of Danube Group, is best known for its 1% monthly payment plan and towers whose names end in “z”. It says the plan has helped deliver more than 15,000 apartments.',
@@ -429,23 +429,23 @@ const art=(k)=>`<figure class="pimg"><img src="dubai-skyline.jpg" alt="" aria-hi
 /* HOME FEATURE: the developer with a current special offer is heroed; set OFFER.dev to that developer.
    Fields: dev, label, project, text, img (optional, an existing file), countdown (ISO date or ''), countdownLabel,
    head (table headings), rows (table rows), note, cta. */
-const OFFER={dev:'binghatti',label:'Special pre-launch offer',project:'The Arts District',
- text:'Apartments beside Tilal Binghatti in Al Rowaiyah First, about 2 km from Dubai Academic City. Register your Expression of Interest (EOI) early to secure your preferred unit before launch prices change.',
- img:'art-district-flyer.jpg',imgAlt:'The Arts District by Binghatti pre-launch flyer: studios from AED 525,000, 1 bedroom AED 850,000, 2 bedroom AED 1,300,000, 60/40 payment plan',
- countdown:'2026-11-27T00:00:00Z',countdownLabel:'EOI registration opens 27 November 2026',
+const OFFER={dev:'binghatti',label:'🚀 Phase 2 launch',project:'The Arts District',title:'The Arts District – Phase 2',
+ text:'Following the successful launch of Phase 1, Binghatti is launching Phase 2 of The Arts District on 2 December 2026. Apartments beside Tilal Binghatti in Al Rowaiyah First, about 2 km from Dubai Academic City. Register now to secure your preferred unit at launch.',
+ img:'',imgAlt:'',
+ countdown:'2026-12-02T00:00:00+04:00',countdownLabel:'Phase 2 launches 2 December 2026',doneLabel:'Phase 2 now launched: register today',
  head:['Unit','Price from'],
- rows:[['Studio','AED 525,000'],['1 bedroom','AED 850,000'],['2 bedroom','AED 1,300,000']],
- note:'Payment plan: 10% on booking, 10% one month later, 40% during construction and 40% on completion. <b>Paying in full?</b> A special rate may be available for cash buyers. <a href="#contact">Contact me for details</a>.',
- cta:'Register your EOI',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'};
+ rows:[['Studio','AED 539,999'],['1 bedroom','AED 874,999'],['2 bedroom','AED 1,424,999']],
+ note:'Contact me for the Phase 2 payment plan and available units. <b>Paying in full?</b> A special rate may be available for cash buyers. <a href="#contact">Contact me for details</a>.',
+ cta:'Register for Phase 2',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'};
 {const o=OFFER,d=DEV[o.dev];
  document.getElementById('featured').innerHTML=`<div class="${o.img?'feat':''}">${o.img?`<img class="flyer" src="${o.img}" alt="${o.imgAlt||''}">`:''}<div>
   <div class="offer-dev"><span class="tag">${o.label}</span><span class="tag">${d.name}</span></div>
-  <h2 style="margin-top:12px">${o.project}</h2><p class="lead">${o.text}</p>
+  <h2 style="margin-top:12px">${o.title||o.project}</h2><p class="lead">${o.text}</p>
   ${o.countdown?`<p style="margin:0;font-weight:600" id="countLbl">${o.countdownLabel}</p><div class="count" id="count"></div>`:''}
   ${o.rows&&o.rows.length?`<table class="stack"><thead><tr>${o.head.map((h,i)=>`<th${i?' class="n"':''}>${h}</th>`).join('')}</tr></thead><tbody>${o.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${o.head[i]||''}"${i?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
   ${o.note?`<p class="disc">${o.note}</p>`:''}
   <div class="cta"><a class="btn" href="#contact" data-dev="${d.name} – ${o.project}">${o.cta}</a>${o.brochure?`<a class="btn ghost" href="${o.brochure}" target="_blank" rel="noopener">View brochure</a>`:``}<a class="btn ghost" href="#${o.dev}">Enter ${d.name} portal</a></div></div></div>`;
- const ho=document.getElementById('heroOffer');ho.href='#'+o.dev;ho.textContent=(/^the /i.test(o.project)?'See ':'See the ')+o.project+' offer';
+ const ho=document.getElementById('heroOffer');ho.href='#'+o.dev;ho.textContent=(/^the /i.test(o.project)?'See ':'See the ')+(o.title||o.project)+(o.title?'':' offer');
  document.getElementById('others').innerHTML=Object.keys(DEV).filter(k=>k!==o.dev).map(k=>`<a class="portal" href="#${k}">${art(k)}<div><h3>${DEV[k].name}</h3><p>${DEV[k].sub}</p><ul>${DEV[k].projects.map(p=>`<li><span>${p.n}</span><b>${p.from.replace(/ \(.*\)/,'')}</b></li>`).join('')}</ul><span>Enter ${DEV[k].name} portal →</span></div></a>`).join('');}
 
 /* Location panels (styled on the developers' brochure location pages). Map uses the same drawing as the site background: X=(lon-55)*2000, Y=(25.35-lat)*2200. */
@@ -483,7 +483,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-dev]');if(
 
 /* countdown */
 const target=new Date(OFFER.countdown||0).getTime();const cEl=document.getElementById('count')||document.createElement('div');
-const tick=()=>{let ms=target-Date.now();if(ms<=0){cEl.innerHTML=`<div style="min-width:auto"><b>EOI registration now open</b><small>${OFFER.project} by ${DEV[OFFER.dev].name}</small></div>`;const l=document.getElementById('countLbl');if(l)l.remove();return}
+const tick=()=>{let ms=target-Date.now();if(ms<=0){cEl.innerHTML=`<div style="min-width:auto"><b>${OFFER.doneLabel||'Registration now open'}</b><small>${OFFER.project} by ${DEV[OFFER.dev].name}</small></div>`;const l=document.getElementById('countLbl');if(l)l.remove();return}
  const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
  cEl.innerHTML=[[d,'days'],[h,'hours'],[m,'mins'],[s,'secs']].map(x=>`<div><b>${String(x[0]).padStart(2,'0')}</b><small>${x[1]}</small></div>`).join('');};
 tick();const timer=setInterval(tick,1000);
@@ -497,7 +497,7 @@ $('curSeg').innerHTML=Object.keys(RATE).map(c=>`<button type="button" role="radi
 const calc=()=>{const b=+$('tBudget').value;
  $('tBudgetOut').textContent=fmt(b,1000);$('tMin').textContent=short(400000);$('tMax').textContent=short(5000000)+'+';
  $('tRent').textContent=fmt(b*.05,100)+' – '+fmt(b*.08,100).replace(cur+' ','');
- $('hookFrom').textContent=short(525000);};
+ $('hookFrom').textContent=short(539999);};
 $('curSeg').addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;cur=x.dataset.c;
  $('curSeg').querySelectorAll('button').forEach(y=>y.setAttribute('aria-checked',String(y.dataset.c===cur)));calc();});
 $('tBudget').addEventListener('input',calc);calc();
