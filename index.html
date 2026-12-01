@@ -94,6 +94,7 @@ th{color:var(--gold2);font-weight:600}td.n{text-align:right;white-space:nowrap}t
 .loc-m{position:relative;min-height:360px}
 .loc-m svg{position:absolute;inset:0;width:100%;height:100%}
 @media(max-width:820px){.loc{grid-template-columns:minmax(0,1fr)}.loc-m{min-height:300px}}
+.promo{margin:14px 0 18px;padding:12px 16px;border:1px solid var(--gold);border-radius:12px;background:rgba(230,184,74,.12);font-weight:600;font-size:17px}.promo b{color:var(--gold)}
 .card .note{font-size:13px;color:var(--mute);margin:0}
 .card .btn{margin-top:auto;align-self:flex-start}
 .phero{padding-top:clamp(28px,4vw,56px);overflow:hidden}
@@ -415,7 +416,7 @@ const DEV={
  binghatti:{name:'Binghatti',sub:'Architectural landmarks and branded towers',intro:'Binghatti Developers is known for its distinctive façades and branded residences, including Bugatti and Mercedes-Benz Places, alongside well-priced apartment launches across the city.',
   facts:[['AED 540K','Arts District Phase 2 entry price'],['2 Dec','Arts District Phase 2 launch'],['2028','Vision Iconic handover']],
   projects:[
-   {n:'The Arts District',tag:'Phase 2 launch · 2 December 2026',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 539,999',plan:'Contact me for the Phase 2 payment plan',hand:'To be announced',note:'Following the successful launch of Phase 1, Binghatti launches Phase 2 on 2 December 2026. 1 bedroom from AED 874,999, 2 bedroom from AED 1,424,999.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
+   {n:'The Arts District',tag:'Phase 2 launch · 2 December 2026',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 539,999',plan:'Contact me for the Phase 2 payment plan',hand:'To be announced',note:'Following the successful launch of Phase 1, Binghatti launches Phase 2 on 2 December 2026. 1 bedroom from AED 874,999, 2 bedroom from AED 1,424,999. 🔥 Exclusive 7% early-bird discount for the first 25% of bookings.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
    {n:'Vision Iconic',tag:'Launched 2026',loc:'Mercedes-Benz Places | Binghatti City, Nad Al Sheba (Meydan)',type:'1–5 bedroom residences and Royal Suites in a ~78-storey landmark',from:'approx. AED 2,250,000',plan:'Contact me for the current payment plan',hand:'2028',note:'Around 7–10 minutes to Downtown Dubai, beside a 65,000 m² central park.',brochure:''}
   ]},
  danube:{name:'Danube',sub:'Pioneer of the 1% monthly payment plan',intro:'Danube Properties, part of Danube Group, is best known for its 1% monthly payment plan and towers whose names end in “z”. It says the plan has helped deliver more than 15,000 apartments.',
@@ -436,11 +437,13 @@ const OFFER={dev:'binghatti',label:'🚀 Phase 2 launch',project:'The Arts Distr
  head:['Unit','Price from'],
  rows:[['Studio','AED 539,999'],['1 bedroom','AED 874,999'],['2 bedroom','AED 1,424,999']],
  note:'Contact me for the Phase 2 payment plan and available units. <b>Paying in full?</b> A special rate may be available for cash buyers. <a href="#contact">Contact me for details</a>.',
+ promo:'🔥 Exclusive <b>7% early-bird discount</b> for the first 25% of bookings.',
  cta:'Register for Phase 2',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'};
 {const o=OFFER,d=DEV[o.dev];
  document.getElementById('featured').innerHTML=`<div class="${o.img?'feat':''}">${o.img?`<img class="flyer" src="${o.img}" alt="${o.imgAlt||''}">`:''}<div>
   <div class="offer-dev"><span class="tag">${o.label}</span><span class="tag">${d.name}</span></div>
   <h2 style="margin-top:12px">${o.title||o.project}</h2><p class="lead">${o.text}</p>
+  ${o.promo?`<p class="promo">${o.promo}</p>`:''}
   ${o.countdown?`<p style="margin:0;font-weight:600" id="countLbl">${o.countdownLabel}</p><div class="count" id="count"></div>`:''}
   ${o.rows&&o.rows.length?`<table class="stack"><thead><tr>${o.head.map((h,i)=>`<th${i?' class="n"':''}>${h}</th>`).join('')}</tr></thead><tbody>${o.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${o.head[i]||''}"${i?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}
   ${o.note?`<p class="disc">${o.note}</p>`:''}
