@@ -48,6 +48,12 @@ header{position:sticky;top:0;z-index:20;background:rgba(6,18,43,.92);backdrop-fi
 @media(max-width:700px){.hero::before,.phero::before{background:linear-gradient(180deg,rgba(6,18,43,.9) 0%,rgba(6,18,43,.75) 60%,rgba(6,18,43,.2) 100%)}}
 .hero .wrap{width:100%;padding-bottom:clamp(120px,18vw,220px)}
 .hero p.lead{color:#dfe5f2}
+.hero.has-logo{background:#011231;align-items:center;min-height:min(80vh,720px)}
+.hero .logo-bg{left:auto;right:0;top:0;width:58%;height:100%;object-fit:contain;object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%),linear-gradient(180deg,transparent 0,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 10%),linear-gradient(180deg,transparent 0,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.hero.has-logo::before{display:none}
+.hero.has-logo .wrap{padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)}
+.hero.has-logo .wrap>*{max-width:min(520px,36vw)}
+@media(max-width:900px){.hero.has-logo{display:block;min-height:0;padding-top:0}.hero .logo-bg{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/2;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}.hero.has-logo::before{display:none}.hero.has-logo .wrap{padding-top:8px}.hero.has-logo .wrap>*{max-width:none}}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;padding:0;list-style:none;color:var(--mute);font-size:14px}
 .ticks li::before{content:"✓ ";color:var(--gold)}
@@ -206,8 +212,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <main>
 <!-- HOME -->
 <section class="view" id="v-home">
-  <div class="band hero">
-    <img class="sky" src="dubai-skyline.jpg" alt="" aria-hidden="true">
+  <div class="band hero has-logo">
+    <img class="sky logo-bg" src="eci-logo.jpg" alt="Estate Capital Investments Ltd. logo: ECI in gold over the Dubai skyline, Invest · Grow · Prosper">
     <div class="wrap">
       <h1>Invest in Dubai.<br><span class="gold">Grow your wealth.</span><br>Build your future.</h1>
       <p class="lead">Estate Capital Investments Ltd. connects UK and international investors with off-plan and pre-launch homes from Dubai's leading developers: DAMAC, Binghatti and Danube. Prices, payment plans and expected returns, explained clearly.</p>
