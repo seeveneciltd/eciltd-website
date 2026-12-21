@@ -426,7 +426,7 @@ const DEV={
  binghatti:{name:'Binghatti',sub:'Architectural landmarks and branded towers',intro:'Binghatti Developers is known for its distinctive façades and branded residences, including Bugatti and Mercedes-Benz Places, alongside well-priced apartment launches across the city.',
   facts:[['AED 510K','Arts District Phase 3 entry price'],['19 Dec','Arts District Phase 3 launch'],['2028','Vision Iconic handover']],
   projects:[
-   {n:'The Arts District',tag:'Phase 3 launched · 19 December 2026',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 510,000',plan:'60/40, with 40% on completion',hand:'Q2 2029',note:'Phase 1 has sold out. Binghatti launched Phase 3 on 19 December 2026. 1 bedroom from AED 827,000, 2 bedroom from AED 1,370,000 (prices after the early-bird discount). 🔥 7% early-bird discount on the first 25% of units, then 6% up to 50%, then 5%.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
+   {n:'The Arts District',tag:'Phase 3 launched · 19 December 2026',loc:'Al Rowaiyah First, by Tilal Binghatti, near Dubai Academic City',type:'Studios, 1 and 2 bedroom apartments',from:'AED 510,000',plan:'60/40, with 40% on completion',hand:'Q2 2029',note:'Phase 1 has sold out. Binghatti launched Phase 3 on 19 December 2026. 1 bedroom from AED 827,000, 2 bedroom from AED 1,370,000 (prices after the launch discount). 🔥 7% Launch Discount.',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'},
    {n:'Vision Iconic',tag:'Launched 2026',loc:'Mercedes-Benz Places | Binghatti City, Nad Al Sheba (Meydan)',type:'1–5 bedroom residences and Royal Suites in a ~78-storey landmark',from:'approx. AED 2,250,000',plan:'Contact me for the current payment plan',hand:'2028',note:'Around 7–10 minutes to Downtown Dubai, beside a 65,000 m² central park.',brochure:''}
   ]},
  danube:{name:'Danube',sub:'Pioneer of the 1% monthly payment plan',intro:'Danube Properties, part of Danube Group, is best known for its 1% monthly payment plan and towers whose names end in “z”. It says the plan has helped deliver more than 15,000 apartments.',
@@ -441,13 +441,13 @@ const art=(k)=>`<figure class="pimg"><img src="dubai-skyline.jpg" alt="" aria-hi
    Fields: dev, label, project, text, img (optional, an existing file), countdown (ISO date or ''), countdownLabel,
    head (table headings), rows (table rows), note, cta. */
 const OFFER={dev:'binghatti',label:'🚀 Phase 3 launch',project:'The Arts District',title:'The Arts District – Phase 3',
- text:'Phase 1 has sold out, and Binghatti launched Phase 3 of The Arts District on 19 December 2026. Apartments beside Tilal Binghatti in Al Rowaiyah First, about 2 km from Dubai Academic City. Register now to secure your preferred unit while the early-bird discount lasts.',
+ text:'Phase 1 has sold out, and Binghatti launched Phase 3 of The Arts District on 19 December 2026. Apartments beside Tilal Binghatti in Al Rowaiyah First, about 2 km from Dubai Academic City. Register now to secure your preferred unit while the launch discount lasts.',
  img:'',imgAlt:'',
  countdown:'2026-12-19T11:00:00+04:00',countdownLabel:'Phase 3 launched 19 December 2026',doneLabel:'Phase 3 now launched: register today',
  head:['Unit','Price from'],
  rows:[['Studio','AED 510,000'],['1 bedroom','AED 827,000'],['2 bedroom','AED 1,370,000']],
- note:'Prices shown are after the 7% early-bird discount. Payment plan 60/40, with 40% on completion; handover Q2 2029. Contact me for available units. <b>Paying in full?</b> A special rate may be available for cash buyers. <a href="#contact">Contact me for details</a>.',
- promo:'🔥 Exclusive <b>7% early-bird discount</b> on the first 25% of units, then 6% up to 50%, then 5%.',
+ note:'Prices shown are after the 7% launch discount. Payment plan 60/40, with 40% on completion; handover Q2 2029. Contact me for available units. <b>Paying in full?</b> A special rate may be available for cash buyers. <a href="#contact">Contact me for details</a>.',
+ promo:'🔥 <b>7% Launch Discount</b>',
  cta:'Register for Phase 3',brochure:'https://www.eciltd.org/brochures/binghatti-the-art-district.pdf'};
 {const o=OFFER,d=DEV[o.dev];
  document.getElementById('featured').innerHTML=`<div class="${o.img?'feat':''}">${o.img?`<img class="flyer" src="${o.img}" alt="${o.imgAlt||''}">`:''}<div>
